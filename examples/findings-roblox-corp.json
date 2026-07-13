@@ -1,0 +1,74 @@
+{
+  "findings": [
+    {
+      "kind": "risk",
+      "severity": "high",
+      "text": "Roblox filed with a stated history of net losses and explicitly warns it may never reach profitability; buyers are underwriting growth, not earnings.",
+      "section": "prospectus_summary",
+      "quote": "We have a history of net losses and we may not be able to achieve or maintain profitability in the future."
+    },
+    {
+      "kind": "red_flag",
+      "severity": "high",
+      "text": "Losses are accelerating, not shrinking, into the listing: net loss per share widened from $(0.60) in 2018 to $(1.39) in 2020, with 2020 net loss of $257.7M vs $71.1M in 2019 (3.6x YoY).",
+      "section": "financial_statements",
+      "quote": "Net loss $ (88,075 $ (71,114 $ (257,691"
+    },
+    {
+      "kind": "red_flag",
+      "severity": "high",
+      "text": "Dual-class structure gives Class B holders 20 votes per share vs 1 for public Class A, an unusually steep ratio (most tech dual-class is 10:1); public holders have effectively no governance leverage.",
+      "section": "capitalization",
+      "quote": "Each holder of our Class A common stock is entitled to one vote per share, each holder of our Class B common stock is entitled to 20 votes per share."
+    },
+    {
+      "kind": "risk",
+      "severity": "medium",
+      "text": "The company itself flags that its recent (COVID-era) growth rates are not a reliable base rate for forecasting; any model extrapolating 2020 engagement forward inherits this warning.",
+      "section": "prospectus_summary",
+      "quote": "We have experienced rapid growth in recent periods, and our recent growth rates may not be indicative of our future growth"
+    },
+    {
+      "kind": "risk",
+      "severity": "medium",
+      "text": "Direct-listing structure: the company raises no primary capital from this registration; existing holders sell. No new cash lands on the balance sheet to fund the loss-making growth.",
+      "section": "use_of_proceeds",
+      "quote": "we will not receive any proceeds from any such sales of our Class A common stock"
+    },
+    {
+      "kind": "risk",
+      "severity": "medium",
+      "text": "Stock-based compensation jumped ~4.5x YoY to $79.2M in 2020, concentrated in R&D; expect meaningful ongoing dilution and a wider GAAP-vs-adjusted gap as a public company.",
+      "section": "financial_statements",
+      "quote": "Total stock-based compensation $ 36,310 $ 17,634 $ 79,158"
+    },
+    {
+      "kind": "risk",
+      "severity": "low",
+      "text": "Quarter-to-quarter results are explicitly unpredictable per the filing; expect volatile prints and guidance risk in the first public year.",
+      "section": "prospectus_summary",
+      "quote": "Our financial condition and results of operations will fluctuate from quarter to quarter, which makes them difficult to"
+    },
+    {
+      "kind": "strength",
+      "severity": "medium",
+      "text": "Deferred-revenue-linked tax asset grew from $14.3M (2018) to $35.0M (2020), consistent with bookings running well ahead of recognized GAAP revenue: cash collection leads the income statement.",
+      "section": "financial_statements",
+      "quote": "Deferred revenue 14,316 19,948 35,026"
+    },
+    {
+      "kind": "strength",
+      "severity": "low",
+      "text": "Loss carryforwards ($76.5M NOL by 2020) shield early profitable years from cash taxes once the model turns, a modest structural tailwind.",
+      "section": "financial_statements",
+      "quote": "Net operating loss carryforwards 26,567 37,525 76,509"
+    },
+    {
+      "kind": "risk",
+      "severity": "low",
+      "text": "No dividends ever, none planned: total return depends entirely on multiple expansion and execution, which sharpens the profitability question above.",
+      "section": "use_of_proceeds",
+      "quote": "We have never declared or paid any cash dividends on our capital stock"
+    }
+  ]
+}

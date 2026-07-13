@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "_purpose_note": "Config for the S-1 Analyzer (Equity Intelligence Engine, Mode A). Ingest a pre-IPO S-1 -> 1-page brief (valuation range, key risks, red flags, comps). Keyless-first: EDGAR + yfinance need no API key.",
+
+  "sec_identity_env": "SEC_IDENTITY",
+  "_sec_identity_note": "SEC requires a User-Agent identity on every request. Read from .env (SEC_IDENTITY). filings.py calls set_identity() with it before any fetch.",
+
+  "comps_universe": ["MSFT", "GOOGL", "META", "AMZN", "NVDA"],
+  "_comps_note": "Default peer set for a valuation snapshot when no explicit comps are passed. Override per-run. Multiples pulled from yfinance (trailing).",
+
+  "red_flag_terms": [
+    "going concern",
+    "net losses",
+    "accumulated deficit",
+    "dual-class",
+    "dual class",
+    "related party",
+    "material weakness",
+    "restatement",
+    "concentration of revenue",
+    "customer concentration"
+  ],
+  "_red_flag_note": "Foundation uses a deterministic keyword scan over raw section text so every red flag carries a source pointer (accession + section). This is a STUB: the LLM synthesis pass replaces/augments it in the next phase. Never emit a finding without a source.",
+
+  "output_format": "markdown",
+  "_output_note": "markdown = free, keyless one-pager.",
+
+  "llm_synthesis": true,
+  "_llm_note": "Enabled 2026-07-12: stop-line met (live EDGAR provenance pass + analyzer.load_llm_findings emits a SourceRef per claim, verbatim quote-anchored). The gate in run.py brief rejects any sourceless claim.",
+
+  "model": "session",
+  "_model_note": "The analyst IS the Claude Code session (equity-intel skill) -- no API key, runs on the Max plan. Route the synthesis step to a strong model (Fable 5 / Opus) per Model Routing."
+}
