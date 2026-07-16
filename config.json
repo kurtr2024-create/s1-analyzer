@@ -29,5 +29,5 @@
   "_llm_note": "Enabled 2026-07-12: stop-line met (live EDGAR provenance pass + analyzer.load_llm_findings emits a SourceRef per claim, verbatim quote-anchored). The gate in run.py brief rejects any sourceless claim.",
 
   "model": "session",
-  "_model_note": "The analyst IS the Claude Code session (equity-intel skill) -- no API key, runs on the Max plan. Route the synthesis step to a strong model (Fable 5 / Opus) per Model Routing."
+  "_model_note": "'session' = the analyst is an interactive LLM session driving the CLI (no API key needed). Any capable model works."
 }
