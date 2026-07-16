@@ -34,9 +34,11 @@ Real briefs generated from real EDGAR filings, in [`examples/`](examples/):
   new-vs-existing investor cost basis, and X/xAI related-party debt inside the
   company's own debt stack; sourced valuation range $752B–$1.77T with the
   method printed.
-- **Roblox** ([S-1 brief](examples/s1-brief-roblox-corp.md)) — 10 findings;
-  the valuation range is honestly omitted because no clean revenue anchor
-  surfaced (the gate working as designed).
+- **Chime** ([S-1 brief](examples/s1-brief-chime-financial-inc.md)) — 14 findings;
+  the profitability inflection (net margin -47% → -16% → -2% → positive in
+  Q1'25), the ~76%-of-revenue interchange concentration under the Durbin
+  small-issuer exemption, and MyPay risk losses tripling +203% YoY; sourced
+  valuation range $9.8B–$15.9B against a live consumer-fintech peer set.
 
 The matching `findings-*.json` files show exactly what the analyst produced
 and what the gate verified.
